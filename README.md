@@ -1,60 +1,105 @@
-<h1>Hi, I'm Dickson! <br/><a href="https://github.com/joshmadakor1">Programmer</a>, <a href="https://www.linkedin.com/in/joshmadakor/">Cybersecurity Professional</a>
+<h1>Hi, I'm Dickson! <br/>
+<a href="https://github.com/demo2726">Cybersecurity Student</a>, 
+Aspiring SOC Analyst & Security Professional
+</h1>
 
 <h2>👨‍💻 Cybersecurity Projects:</h2>
 
-- <b>Cisco Packet Tracer</b>
-  - [Windows EventLog: Failed RDP Logins Source IP to full GeoData Conversion](https://github.com/joshmadakor1/Sentinel-Lab)
-- <b>Cyber Forensics</b>
-  - [Windows EventLog: Failed RDP Logins Source IP to full GeoData Conversion](https://github.com/joshmadakor1/Sentinel-Lab)
+- <b>Digital Forensics</b>
+  - [USB Digital Forensics & Steganography Investigation](PASTE-YOUR-PROJECT-LINK-HERE)
+  - [Autopsy Forensic Analysis](PASTE-LINK-HERE)
+
+- <b>Cisco Packet Tracer / Network Security</b>
+  - [Enterprise Network with Security Controls](PASTE-LINK-HERE)
+  - [DHCP Snooping Lab](PASTE-LINK-HERE)
+  - [Network Segmentation Lab](PASTE-LINK-HERE)
+  - [Routing and Switching Troubleshooting](PASTE-LINK-HERE)
+
+- <b>Intrusion Detection & Monitoring</b>
+  - [Snort IDS Configuration Lab](PASTE-LINK-HERE)
+  - [Syslog Monitoring Lab](PASTE-LINK-HERE)
+  - [Windows Event Viewer Security Analysis](PASTE-LINK-HERE)
+  - [Windows Audit Policy Configuration](PASTE-LINK-HERE)
+
+- <b>Reconnaissance & Security Testing</b>
+  - [Nmap Reconnaissance Lab](PASTE-LINK-HERE)
+  - [Recon-ng Investigation](PASTE-LINK-HERE)
+  - [theHarvester Reconnaissance](PASTE-LINK-HERE)
+  - [DNSRecon and DNS Enumeration](PASTE-LINK-HERE)
+  - [Maltego Reconnaissance Lab](PASTE-LINK-HERE)
+
+- <b>Linux & System Security</b>
+  - [IPTables Firewall Configuration](PASTE-LINK-HERE)
+  - [Linux Security Hardening](PASTE-LINK-HERE)
+  - [Fail2Ban Setup](PASTE-LINK-HERE)
+  - [SELinux & AppArmor Guide](PASTE-LINK-HERE)
+
 - <b>Cryptography</b>
-  - [Windows EventLog: Failed RDP Logins Source IP to full GeoData Conversion](https://github.com/joshmadakor1/Sentinel-Lab)
-- <b>Sec Policy Legal Ethics & Comp</b>
-  - [Windows EventLog: Failed RDP Logins Source IP to full GeoData Conversion](https://github.com/joshmadakor1/Sentinel-Lab)
-- <b>System Security</b>
-  - [Windows EventLog: Failed RDP Logins Source IP to full GeoData Conversion](https://github.com/joshmadakor1/Sentinel-Lab)
-<h2>👨‍💻 Software Development Projects:</h2>
+  - [Cryptography Labs and Exercises](PASTE-LINK-HERE)
+  - [PKI and Digital Certificates](PASTE-LINK-HERE)
+  - [Hashing and Encryption Exercises](PASTE-LINK-HERE)
+
+- <b>Security Policy, Risk & Compliance</b>
+  - [IT Infrastructure Security Policies](PASTE-LINK-HERE)
+  - [Risk Management Assessment](PASTE-LINK-HERE)
+  - [Access Control Policy Analysis](PASTE-LINK-HERE)
+  - [Incident Response Policy](PASTE-LINK-HERE)
+
+<h2>👨‍💻 Programming & Automation Projects:</h2>
+
+- <b>Python</b>
+  - [Python Cybersecurity Projects](PASTE-LINK-HERE)
+  - [Regular Expression Email Extraction Lab](PASTE-LINK-HERE)
 
 - <b>PowerShell</b>
-  - [Windows EventLog: Failed RDP Logins Source IP to full GeoData Conversion](https://github.com/joshmadakor1/Sentinel-Lab)
-  - [JWipe (Disk Wiping Utility)](https://github.com/joshmadakor1/Jwipe.PowerShell)
-  - [Active Directory Bulk User Creation](https://github.com/joshmadakor1/AD_PS)
-  - [FIM (File Integrity Monitor)](https://github.com/joshmadakor1/PowerShell-Integrity-FIM)
-- <b>Python</b>
-  - [Package Delivery Application (Datastructures and Algorithms Demo)](https://github.com/joshmadakor1/Package-Delivery-Pathfinding-Algorithm)
-- <b>Ruby</b>
-  - [Package Delivery Application (Datastructures and Algorithms Demo)](https://github.com/joshmadakor1/Package-Delivery-Pathfinding-Algorithm)
-  - 
-<h2>📺 Popular YouTube Videos</h2>
+  - [PowerShell Security Scripts](PASTE-LINK-HERE)
 
-- [How to get into Cybersecurity Starting From Zero](https://www.youtube.com/watch?v=a83ASGn_V_s)
-- [A Day in the Life of a Cybersecurity Anayst](https://www.youtube.com/watch?v=uHy3oM7NnoU)
-- [How to Create a KeyLogger (C#)](https://www.youtube.com/watch?v=N-L9hklSlNk)
-- [Ransomware Demonstration (C#)](https://www.youtube.com/watch?v=OfvdQeh79s0)
-- [Is WGU Legit?](https://www.youtube.com/watch?v=E2MwRWxDBkA)
+<h2>🧰 Cybersecurity Tools & Technologies:</h2>
 
-<h2> 🤳 Connect with me:</h2>
+- Autopsy
+- Nmap
+- Wireshark
+- Snort
+- Cisco Packet Tracer
+- IPTables
+- Windows Event Viewer
+- Recon-ng
+- Maltego
+- theHarvester
+- DNSRecon
+- Linux
+- Python
+- PowerShell
+- Git
+- GitHub
 
-[<img align="left" alt="JoshMadakor | YouTube" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/youtube.svg" />][youtube]
-[<img align="left" alt="JoshMadakor | Twitter" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/twitter.svg" />][twitter]
-[<img align="left" alt="JoshMadakor | LinkedIn" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />][linkedin]
-[<img align="left" alt="JoshMadakor | Instagram" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/instagram.svg" />][instagram]
+<h2>🎯 Current Focus:</h2>
 
-[twitter]: https://twitter.com/joshmadakor
-[youtube]: https://www.youtube.com/c/joshmadakor
-[instagram]: https://www.instagram.com/joshmadakor/
-[linkedin]: https://linkedin.com/in/joshmadakor
+- SOC / Blue Team Operations
+- Security Monitoring
+- Incident Response
+- Digital Forensics
+- Network Security
+- Penetration Testing Fundamentals
+- Home Lab Development
+- CompTIA Security+
 
-<!--
-**joshmadakor1/joshmadakor1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h2>📂 Featured Project:</h2>
 
-Here are some ideas to get you started:
+- [USB Digital Forensics & Steganography Investigation](PASTE-YOUR-PROJECT-LINK-HERE)
+  - Analyzed a forensic USB image using Autopsy
+  - Identified and documented suspicious artifacts
+  - Verified file hashes
+  - Analyzed Windows Zone Identifiers
+  - Used hexadecimal analysis and JPEG magic numbers
+  - Recovered hidden image data
+  - Investigated steganography techniques
+  - Documented policy violations and forensic findings
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<h2>🤝 Connect with me:</h2>
+
+[<img align="left" alt="Dickson | LinkedIn" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />][linkedin]
+
+<br/>
+
+[linkedin]: PASTE-YOUR-LINKEDIN-URL-HERE
