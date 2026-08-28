@@ -6,7 +6,7 @@ Aspiring SOC Analyst & Security Professional
 <h2>👨‍💻 Cybersecurity Projects:</h2>
 
 - <b>Digital Forensics</b>
-  - [USB Digital Forensics & Steganography Investigation]([PASTE-YOUR-PROJECT-LINK-HERE](https://github.com/demo2726/security-guides/tree/main/Labs/digital-forensics/usb-steganography-investigation))
+  - [USB Digital Forensics & Steganography Investigation](https://github.com/demo2726/security-guides/tree/main/Labs/digital-forensics/usb-steganography-investigation)
   - [Autopsy Forensic Analysis](PASTE-LINK-HERE)
 
 - <b>Cisco Packet Tracer / Network Security</b>
