@@ -7,6 +7,25 @@ I am pursuing a Bachelor of Science in Cybersecurity at Eastern Michigan Univers
 
 This portfolio showcases my hands-on cybersecurity projects, academic investigations, enterprise lab environments, and technical skills.
 
+## 🎥 Project Demonstration
+
+**[Watch the Full MogakaLab Demonstration on YouTube](https://www.youtube.com/watch?v=H1ZdWlnmduo)**
+
+A technical walkthrough of my enterprise-style cybersecurity lab, demonstrating virtualization, network security, centralized identity management, public key infrastructure, and SOC monitoring.
+
+### Technologies Demonstrated
+
+- Proxmox Virtual Environment
+- pfSense Firewall
+- Windows Server 2025
+- Ubuntu Linux
+- Active Directory and DNS
+- Group Policy
+- Certificate Authorities and PKI
+- Splunk Enterprise
+- Centralized Log Aggregation
+- End-to-End Security Event Validation
+
 <h2>👨‍💻 Cybersecurity Projects:</h2>
 
 - <b>Digital Forensics</b>
