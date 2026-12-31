@@ -1,5 +1,50 @@
+# Hi, I'm Dickson Mogaka (Recruiter Section)
 
-<h1>Hi, I'm Dickson Mogaka! 👋<br/>
+**Cybersecurity student | CompTIA Security+ ce | Aspiring SOC / Security Analyst**
+
+I'm pursuing a B.S. in Cybersecurity at Eastern Michigan University, with an expected graduation in 2027. My hands-on academic and lab work focuses on security operations, incident response, digital forensics, network traffic analysis and enterprise security administration.
+
+[View my cybersecurity portfolio](https://github.com/demo2726/security-guides/blob/main/START-HERE.md) · [LinkedIn](https://www.linkedin.com/in/dickson-mogaka-928050237/) · [MogakaLab demonstration](https://www.youtube.com/watch?v=H1ZdWlnmduo)
+
+## Featured projects
+
+| Project | What I worked on |
+| --- | --- |
+| [MogakaLab — Enterprise Security](https://github.com/demo2726/security-guides/tree/main/Labs/system-security/mogakalab-enterprise-security) | Designed six planned zones and implemented two internal network segments using Proxmox, pfSense, Windows Server, Active Directory, PKI, Linux and centralized logging. |
+| [Splunk — Centralized Log Aggregation](https://github.com/demo2726/security-guides/tree/main/Labs/Security-operations/splunk-log-aggregation) | Collected Windows, Linux and firewall logs; documented a historical inventory of 243,096 events and verified fresh events from three source systems. |
+| [SOC Night — Ransomware Defense](https://github.com/demo2726/security-guides/tree/main/Labs/Security-operations/soc-night-ransomware-defense) | Investigated Wazuh file-integrity alerts, preserved SSH key evidence, restored verified web content and performed scoped defensive remediation in a team exercise. |
+| [Network Forensics Capstone](https://github.com/demo2726/security-guides/tree/main/Labs/network-forensics/network-incident-capstone) | Investigated 13,580 captured packets alongside firewall, DHCP and directory records; documented suspicious network activity and 240 blocked external SMB attempts. |
+| [Windows Digital Forensics Capstone](https://github.com/demo2726/security-guides/tree/main/Labs/digital-forensics/windows-forensics-capstone) | Correlated disk, Registry, memory and application artifacts, documenting evidence integrity, alternative interpretations and recovery limitations. |
+| [Andromeda — Malware Analysis](https://github.com/demo2726/security-guides/tree/main/Labs/malware-analysis/andromeda-executable-analysis) | Compared packed and unpacked PE structures, investigated imports and IDA cross-references, and documented controlled runtime observations and limitations. |
+
+## Additional hands-on work
+
+- [Network Forensics & Traffic Analysis](https://github.com/demo2726/security-guides/tree/main/Labs/network-forensics)
+- [IA428 Digital Forensics Collection](https://github.com/demo2726/security-guides/blob/main/Labs/digital-forensics/IA428-portfolio-index.md)
+- [USB Steganography Investigation](https://github.com/demo2726/security-guides/tree/main/Labs/digital-forensics/usb-steganography-investigation)
+- [Cisco Packet Tracer Networking Labs](https://github.com/demo2726/security-guides/tree/main/Labs/cisco-packet-tracer)
+
+## Technical experience
+
+| Area | Tools and skills practiced |
+| --- | --- |
+| Security Operations | Splunk Enterprise, Wazuh, Windows Event Logs, syslog, alert triage |
+| Network Analysis | Wireshark, Zeek, tcpdump, PCAP and firewall-log correlation |
+| Digital Forensics | Autopsy, SIFT, RegRipper, Volatility 3, evidence integrity |
+| Infrastructure | Proxmox, pfSense, Windows Server, Active Directory, Group Policy, PKI, Linux |
+| Malware Analysis | IDA Pro, PEview, UPX, Regshot, static and controlled dynamic analysis |
+| Networking & Automation | Cisco Packet Tracer, IPv4/IPv6, VLANs, DHCP, Python, PowerShell, Bash and Git |
+
+## Education and certification
+
+- **Eastern Michigan University** — B.S. Cybersecurity, in progress; expected 2027
+- **CompTIA Security+ ce** — earned 2025
+
+I am interested in entry-level security operations, blue-team analysis, incident response and digital forensics opportunities, including internships.
+
+All featured projects are authorized educational or training work. Portfolio summaries are intended for public sharing; sensitive evidence, credentials and restricted coursework require separate permission and redaction review.
+
+<h1>Hi, I'm Dickson Mogaka! (General Section) 👋<br/>
 <a href="https://github.com/demo2726">Cybersecurity Student</a> | CompTIA Security+ Certified | Aspiring SOC Analyst
 </h1>
 
